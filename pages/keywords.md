@@ -6,4 +6,4 @@ permalink: /keywords.html
 
 ## Glossary of Keywords
 
-Keyword essays, an introduction etc.
+POEM's teaching and learning objects are organized by keyword, topics relating to critical literacy themes. The essays linked in this glossary introduce and contextualize keywords and their object groups.
