@@ -4,7 +4,7 @@ layout: keyword
 permalink: /keyword/prompting
 ---
 
-### Framing Prompting
+### Framing
 
 Before we discuss the concept of prompting, we need to explain some AI-related terms that are relevant to understanding prompting.
 

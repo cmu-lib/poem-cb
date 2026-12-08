@@ -4,7 +4,7 @@ layout: keyword
 permalink: /keyword/openness
 ---
 
-### Framing Prompting
+### Framing
 
 “...knowledge is nonrivalrous [...] We can share it without dividing it and consume it without diminishing it” [(Suber 2012)](https://direct.mit.edu/books/book/3754/Open-Access).
 
